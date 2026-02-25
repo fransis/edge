@@ -1,0 +1,18 @@
+# Compiled binaries
+signal_generator
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.pkl
+*.db
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
